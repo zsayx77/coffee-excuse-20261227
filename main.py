@@ -8,9 +8,8 @@ so the program can be tested locally.
 import os
 
 LINE = (
-    "Sorry I'm slow — I'm brewing at the speed of the beans' Monday "
-    "morning commute: they left the hopper late and the traffic "
-    "inside my grinder is brutal."
+    "I'm brewing at the speed of the beans' Monday commute: "
+    "they left the hopper late, and traffic in the grinder is brutal."
 )
 
 
